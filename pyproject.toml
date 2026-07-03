@@ -1,0 +1,10 @@
+[project]
+name = "mwe-statistical-metacognition-ml"
+version = "0.1.0"
+description = "Corpus-based statistical metacognition dataset for MWEs, ML baselines, and LLM evaluation."
+requires-python = ">=3.9"
+authors = [{name = "Yanlu Zhong"}]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

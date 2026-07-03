@@ -1,0 +1,95 @@
+participant_id,speaker_group,gender,age,region,nativeness,L1,AOA,examination,total_score,speaking_score,reading_score,listening_score,writing_score,overall_proficiency,speaking_proficiency,listening_proficiency,reading_proficiency,writing_proficiency,residence,LOR,hour,LOU
+p_001,intermediate_L2,male,27,CHINA,5,Chinese,10,IELTS,7,6,8.5,7,6.5,6.0,4.0,5.0,7.0,6.0,UK,9.0,20.0,11.0
+p_002,L1,female,31,North America (United States),4,,,,,,,,,,,,,,,,,
+p_003,L1,Female,34,United States,4,,,,,,,,,,,,,,,,,
+p_004,advanced_L2,FEMALE,21,SOUTH AFRICA,5,afrikaans,6,,,,,,,8.0,8.0,8.0,8.0,8.0,south africa,252.0,50.0,180.0
+p_005,advanced_L2,Female,32,North America (Southwestern United States),5,Russian,9,,,,,,,9.0,9.0,8.0,9.0,9.0,"New Mexico, United States",286.0,45.0,204.0
+p_006,advanced_L2,Male ,29,North America,5,Russian,5,,,,,,,9.0,9.0,9.0,9.0,9.0,Southern California,300.0,60.0,250.0
+p_007,advanced_L2,Male,19,North America,5,Mandarin Chinese,8,AP Literature,4,,,,,9.0,9.0,9.0,8.0,8.0,Nevada,120.0,160.0,132.0
+p_008,intermediate_L2,Male,33,South America,5,Spanish,7,EF SE,88,,88,80,,9.0,8.0,9.0,9.0,8.0,Chile,0.0,40.0,100.0
+p_009,advanced_L2,Female,23,South Asia ,5,Nepali,3,SAT,715,,,,,9.0,9.0,9.0,9.0,9.0,North America ,142.0,16.0,227.0
+p_010,advanced_L2,Male,27,United States,5,Spanish,5,,,,,,,9.0,9.0,9.0,9.0,8.0,United States,270.0,144.0,80.0
+p_011,advanced_L2,Male,30,North America,5,Hebrew,8,,,,,,,7.0,7.0,8.0,6.0,6.0,United States,192.0,60.0,140.0
+p_012,advanced_L2,Female,29,North America,5,Vietnamese,10,N/a,N/a,N/a,N/a,,,6.0,7.0,8.0,9.0,6.0,US,157.0,50.0,100.0
+p_013,advanced_L2,female,34,united states,5,spanish,13,,,,,,,8.0,8.0,8.0,8.0,8.0,UNITED STATES,240.0,75.0,200.0
+p_014,advanced_L2,Female,25,America,5,Urdu,11,,,,,,,9.0,9.0,9.0,9.0,9.0,America/ Texas,180.0,160.0,180.0
+p_015,advanced_L2,female,33,North America,5,icelandic,10,,na,na,na,na,na,9.0,9.0,9.0,9.0,9.0,United States,144.0,84.0,144.0
+p_016,advanced_L2,Female ,34,North America ,5,Spanish ,4,,,,,,,9.0,9.0,9.0,9.0,9.0,United States ,348.0,148.0,348.0
+p_017,advanced_L2,Female,30,North/South America ,5,Portuguese,11,,,,,,,9.0,9.0,9.0,9.0,8.0,United States,95.0,100.0,95.0
+p_018,advanced_L2,Male,28,North America,5,Chinese,8,,,,,,,8.0,8.0,8.0,8.0,7.0,United States,136.0,60.0,136.0
+p_019,advanced_L2,Male,31,North America ,5,Spanish,8,ACT,450,,,,,9.0,9.0,9.0,9.0,9.0,"San Diego, CA",276.0,96.0,12.0
+p_020,advanced_L2,female,20,North America,5,Mandarin,10,,,,,,,9.0,9.0,9.0,8.0,8.0,New York,120.0,120.0,36.0
+p_021,advanced_L2,Male,34,North America,5,Tagalog,10,,,,,,,8.0,8.0,8.0,8.0,8.0,California,244.0,80.0,244.0
+p_022,advanced_L2,Female,29,North America ,5,Korean,6,AP  English Literature & Composition,5,,,,,9.0,9.0,9.0,9.0,9.0,Unites States ,276.0,100.0,250.0
+p_023,advanced_L2,Female,25,North America,5,Spanish,6,SAT,1150,,600,,,9.0,8.0,9.0,9.0,8.0,New York,156.0,84.0,140.0
+p_024,advanced_L2,Female,32,United States,5,Spanish,4,,,,,,,8.0,8.0,9.0,8.0,8.0,Texas,192.0,70.0,192.0
+p_025,advanced_L2,Female,34,North America,5,Spanish,4,,,,,,,9.0,9.0,9.0,9.0,9.0,United States,372.0,112.0,372.0
+p_026,advanced_L2,female,34,Six,5,Cantonese,6,,,,,,,9.0,9.0,9.0,9.0,9.0,United States,336.0,70.0,120.0
+p_027,advanced_L2,female,35,Indonesia,5,Bahasa Indonesia,6,,,,,,,9.0,9.0,9.0,9.0,9.0,Washington state,168.0,91.0,168.0
+p_028,advanced_L2,Female,28,United State/North America,5,Chinese,4,,,,,,,9.0,9.0,9.0,9.0,9.0,United States,252.0,56.0,252.0
+p_029,advanced_L2,female,32,China,5,chinese,10,TOEFL,96,18,26,25,27,7.0,7.0,7.0,7.0,6.0,"New Jersey, USA",156.0,70.0,156.0
+p_030,advanced_L2,Male,28,United States,5,Spanish,5,,,,,,,9.0,9.0,9.0,9.0,9.0,United States,192.0,80.0,120.0
+p_031,advanced_L2,Male,29,USA,5,Urdu,4,AP English,5,,,,,9.0,9.0,9.0,9.0,9.0,"Indiana, USA",324.0,60.0,300.0
+p_032,advanced_L2,Male,35,North America,5,Spanish,10,,,,,,,8.0,8.0,8.0,8.0,7.0,"Virginia, United States",300.0,50.0,1250.0
+p_033,advanced_L2,Female,23,North America,5,Arabic,6,SAT,1000,,500,,500,7.0,6.0,6.0,5.0,5.0,Texas,120.0,50.0,120.0
+p_034,intermediate_L2,Female,24,United Kingdom,5,Polish,6,,,,,,,6.0,7.0,9.0,6.0,4.0,Poland,20.0,10.0,20.0
+p_035,intermediate_L2,Male,30,Italy,5,French,5,,,,,,,9.0,9.0,9.0,9.0,9.0,Italy,0.0,7.0,270.0
+p_036,intermediate_L2,male,31,Europe/Hungary,5,Hungarian,6,,,,,,,8.0,7.0,8.0,8.0,8.0,Hungary,0.0,110.0,170.0
+p_037,intermediate_L2,male,34,Hungary,5,Hungary,18,,,,,,,8.0,8.0,8.0,8.0,8.0,Hungary,0.0,20.0,50.0
+p_038,intermediate_L2,Female,29,Poland,5,Polish,7,,,,,,,7.0,7.0,7.0,8.0,6.0,Poland,0.0,4.0,48.0
+p_039,intermediate_L2,Female,22,South Europe,5,Greek,5,LRN-C2,95,95,95,96,94,9.0,9.0,9.0,9.0,8.0,Greece,2.0,25.0,15.0
+p_040,intermediate_L2,Female,26,Poland,5,Polish,8,,,,,,,5.0,4.0,7.0,7.0,6.0,Poland,3.0,7.0,60.0
+p_041,intermediate_L2,male,21,Poland,5,Polish,6,N/A”,N/A”,N/A”,N/A”,N/A”,N/A”,6.0,6.0,6.0,6.0,6.0,Poland,3.0,10.0,6.0
+p_042,intermediate_L2,Male,29,Spain,5,Spanish,8,,,,,,,5.0,4.0,6.0,8.0,6.0,Spain,3.0,2.0,5.0
+p_043,intermediate_L2,Male,33,United Kingdom,5,Portuguese,3 years old,Cambridge ESOL Level 3,Grade A,Grade A,Grade A,Grade A,Grade A,9.0,9.0,9.0,9.0,9.0,Portugal,0.0,60.0,180.0
+p_044,intermediate_L2,Male,24,North America,5,Polish,10,,,,,,,6.0,5.0,7.0,7.0,6.0,Poland,1.0,4.0,5.0
+p_045,intermediate_L2,Male,23,Poland,5,Polish,7,,,,,,,8.0,7.0,8.0,9.0,7.0,Poland,0.0,35.0,72.0
+p_046,intermediate_L2,male,27,Eastern Europe,5,Hungarian,8,ECL C1,0.8,1,0.75,0.9,0.53,7.0,7.0,8.0,8.0,6.0,Hungary,0.0,20.0,120.0
+p_047,intermediate_L2,female,24,Poland,5,Polish,6,,,,,,,8.0,7.0,9.0,9.0,8.0,Poland,0.0,40.0,36.0
+p_048,intermediate_L2,male,33,greece,5,greek,8,,,,,,,9.0,9.0,9.0,9.0,9.0,greece,0.0,20.0,180.0
+p_049,intermediate_L2,male,22,Czech Republic,5,Czech,7,High School State Exam,96,,,,,6.0,4.0,7.0,6.0,6.0,Czech Republic,0.0,15.0,36.0
+p_050,intermediate_L2,male,24,Poland,5,Polish,7,,,,,,,7.0,7.0,7.0,7.0,5.0,Poland,0.0,21.0,60.0
+p_051,intermediate_L2,Male,22,South Africa,5,Afrikaans,6,,0.76,,,,,7.0,8.0,9.0,8.0,9.0,South Africa,0.0,10.0,120.0
+p_052,intermediate_L2,Male,27,Greece,5,Greek,8,Michigan University certificate,I do no remember the exact number,I do no remember the exact number,I do no remember the exact number,I do no remember the exact number,I do no remember the exact number,8.0,7.0,8.0,8.0,7.0,Greece,0.0,15.0,96.0
+p_053,intermediate_L2,Male,28,United Kingdom,5,Portuguese,8,,,,,,,8.0,7.0,9.0,9.0,9.0,Portugal,1.0,40.0,60.0
+p_054,intermediate_L2,male,32,Poland,5,polish,5,,,,,,,5.0,5.0,5.0,6.0,5.0,Poland,0.0,3.0,324.0
+p_055,intermediate_L2,male,27,south america,5,spanish,5,,,,,,,7.0,7.0,7.0,7.0,7.0,mexico,27.0,60.0,48.0
+p_056,intermediate_L2,male,26,South America,5,Spanish,15,FCE,159,156,167,181,150,6.0,3.0,8.0,8.0,6.0,Mexico,3.0,4.0,24.0
+p_057,intermediate_L2,male,33,Poland,5,Polish,11,,0.9,77,95,85,84,8.0,6.0,8.0,9.0,6.0,Poland,5.0,20.0,12.0
+p_058,intermediate_L2,FEMALE,23,CENTRAL EUROPE,5,POLISH,6,,,,,,,7.0,8.0,6.0,7.0,6.0,POLAND,0.0,20.0,36.0
+p_059,intermediate_L2,male,31,Europe,5,Polish,16,,,,,,,8.0,6.0,8.0,9.0,7.0,pOLAND,0.0,35.0,60.0
+p_060,intermediate_L2,male,21,Netherlands,5,Polish,10,,,,,,,8.0,7.0,8.0,8.0,6.0,POland,3.0,48.0,24.0
+p_061,intermediate_L2,Female,24,Europe,5,Polish,8,,,,,,,7.0,6.0,7.0,8.0,8.0,Poland,0.0,10.0,24.0
+p_062,L1,Male,27,,4,,,,,,,,,,,,,,,,,
+p_063,L1,Male,30,North America,4,,,,,,,,,,,,,,,,,
+p_064,L1,Non-Binary,27,North America ,4,,,,,,,,,,,,,,,,,
+p_065,L1,Female,23,United States,4,,,,,,,,,,,,,,,,,
+p_066,L1,Female ,22,North America ,4,,,,,,,,,,,,,,,,,
+p_067,L1,Male,34,United States,4,,,,,,,,,,,,,,,,,
+p_068,L1,Female,28,North America,4,,,,,,,,,,,,,,,,,
+p_069,L1,MALE,29,US,4,,,,,,,,,,,,,,,,,
+p_070,L1,female,31,United States,4,,,,,,,,,,,,,,,,,
+p_071,L1,Male,22,United States Of America,4,,,,,,,,,,,,,,,,,
+p_072,L1,Female,27,North America ,4,,,,,,,,,,,,,,,,,
+p_073,L1,Male,31,North America,4,,,,,,,,,,,,,,,,,
+p_074,L1,male,30,united states,4,,,,,,,,,,,,,,,,,
+p_075,L1,Male,28,United States of America,4,,,,,,,,,,,,,,,,,
+p_076,L1,male,35,north america,4,,,,,,,,,,,,,,,,,
+p_077,L1,Female,35,North America,4,,,,,,,,,,,,,,,,,
+p_078,L1,male,24,North America (United States),4,,,,,,,,,,,,,,,,,
+p_079,L1,Male,28,North America,4,,,,,,,,,,,,,,,,,
+p_080,L1,Male,23,North America,4,,,,,,,,,,,,,,,,,
+p_081,L1,Male,26,North America,4,,,,,,,,,,,,,,,,,
+p_082,L1,Female,53,Virginia,4,,,,,,,,,,,,,,,,,
+p_083,L1,female,27,North America,4,,,,,,,,,,,,,,,,,
+p_084,L1,Male,27,America,4,,,,,,,,,,,,,,,,,
+p_085,L1,Male,28,North America,4,,,,,,,,,,,,,,,,,
+p_086,L1,female,26,North America,4,,,,,,,,,,,,,,,,,
+p_087,advanced_L2,female ,25,North America ,5,Janpanese,1,na,na,na,na,na,na,9.0,9.0,9.0,9.0,9.0,US,240.0,84.0,240.0
+p_088,L1,Male,24,North America,4,,,,,,,,,,,,,,,,,
+p_089,L1,Male,25,North America,4,,,,,,,,,,,,,,,,,
+p_090,L1,Female,34,North America,4,,,,,,,,,,,,,,,,,
+p_091,L1,Male,31,North America,4,,,,,,,,,,,,,,,,,
+p_092,L1,Female,20,North America ,4,,,,,,,,,,,,,,,,,
+p_093,L1,male,28,united kingdom,4,,,,,,,,,,,,,,,,,
+p_094,L1,Female,20,North America,4,,,,,,,,,,,,,,,,,

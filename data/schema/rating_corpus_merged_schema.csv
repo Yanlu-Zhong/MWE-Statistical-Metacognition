@@ -1,0 +1,10 @@
+column,description
+participant_id,local anonymized participant identifier
+speaker_group,"L1, advanced_L2, or intermediate_L2"
+item_id,local binomial item identifier
+phrase,English binomial phrase
+rating_type,"frequency, dispersion, forward, or backward"
+rating,human rating on the original scale
+rating_z_by_participant,rating standardized within participant
+corpus_z,corpus metric standardized across binomials for the corresponding rating type
+speaker_corpus_abs_difference,absolute difference between standardized human rating and corpus value

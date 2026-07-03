@@ -1,0 +1,16 @@
+column,description
+item_id,local binomial item identifier
+phrase,binomial phrase
+word1,first constituent
+word2,second constituent
+frequency_coca,log-transformed corpus frequency metric
+dispersion_coca,KLD-based dispersion metric
+forward_coca,directional association from first to second constituent
+backward_coca,directional association from second to first constituent
+length1,length of first constituent
+length2,length of second constituent
+orthographic_neighborhood_1,orthographic neighborhood of first constituent
+phonological_neighborhood_1,phonological neighborhood of first constituent
+orthographic_neighborhood_2,orthographic neighborhood of second constituent
+phonological_neighborhood_2,phonological neighborhood of second constituent
+t_score,t-score used for binomial selection

@@ -1,0 +1,18 @@
+{
+  "n_participants_raw": 94,
+  "n_items": 300,
+  "n_rating_rows_raw_long": 112800,
+  "n_rating_rows_analysis": 112000,
+  "rating_types": [
+    "frequency",
+    "dispersion",
+    "forward",
+    "backward"
+  ],
+  "speaker_groups": {
+    "L1": 34,
+    "intermediate_L2": 30,
+    "advanced_L2": 30
+  },
+  "doi": "10.1017/S0272263125101411"
+}

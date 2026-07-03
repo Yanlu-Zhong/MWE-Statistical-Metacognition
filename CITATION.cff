@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+title: "MWE Statistical Metacognition ML"
+message: "If you use this dataset or code, please cite the associated article."
+type: dataset
+authors:
+  - family-names: Zhong
+    given-names: Yanlu
+  - family-names: Todd
+    given-names: Simon
+  - family-names: Gries
+    given-names: Stefan Th.
+  - family-names: Brehm
+    given-names: Laurel
+year: 2025
+doi: 10.1017/S0272263125101411
+preferred-citation:
+  type: article
+  title: "Metacognition of frequency, directional association strength, and dispersion of MWEs in first and second language speakers"
+  authors:
+    - family-names: Zhong
+      given-names: Yanlu
+    - family-names: Todd
+      given-names: Simon
+    - family-names: Gries
+      given-names: Stefan Th.
+    - family-names: Brehm
+      given-names: Laurel
+  journal: "Studies in Second Language Acquisition"
+  year: 2025
+  doi: 10.1017/S0272263125101411
